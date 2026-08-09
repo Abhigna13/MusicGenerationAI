@@ -1,0 +1,67 @@
+[
+    {
+        "title": "Relaxing Lo-fi Music",
+        "prompt": "Create an epic cinematic soundtrack for a fantasy adventure.",
+        "genre": "Lo-fi",
+        "mood": "Relaxing",
+        "duration": "30 seconds",
+        "generation_mode": "Creative",
+        "creativity": 0.7,
+        "audio_type": "Instrumental",
+        "audio_file": "generated_music\\music_20260809_195402.wav",
+        "created_at": "2026-08-09 19:54:02",
+        "favorite": false
+    },
+    {
+        "title": "Epic Cinematic Music",
+        "prompt": "Create an epic cinematic soundtrack for a fantasy adventure.",
+        "genre": "Cinematic",
+        "mood": "Epic",
+        "duration": "30 seconds",
+        "generation_mode": "Creative",
+        "creativity": 0.7,
+        "audio_type": "Instrumental",
+        "audio_file": "generated_music\\music_20260809_195429.wav",
+        "created_at": "2026-08-09 19:54:29",
+        "favorite": false
+    },
+    {
+        "title": "Energetic Electronic Music",
+        "prompt": "Create an epic cinematic soundtrack for a fantasy adventure.",
+        "genre": "Electronic",
+        "mood": "Energetic",
+        "duration": "30 seconds",
+        "generation_mode": "Creative",
+        "creativity": 0.7,
+        "audio_type": "Instrumental",
+        "audio_file": "generated_music\\music_20260809_195502.wav",
+        "created_at": "2026-08-09 19:55:02",
+        "favorite": false
+    },
+    {
+        "title": "Peaceful Classical Music",
+        "prompt": "Create an epic cinematic soundtrack for a fantasy adventure.",
+        "genre": "Classical",
+        "mood": "Peaceful",
+        "duration": "30 seconds",
+        "generation_mode": "Creative",
+        "creativity": 0.7,
+        "audio_type": "Instrumental",
+        "audio_file": "generated_music\\music_20260809_195525.wav",
+        "created_at": "2026-08-09 19:55:25",
+        "favorite": false
+    },
+    {
+        "title": "Happy Pop Music",
+        "prompt": "Create an epic cinematic soundtrack for a fantasy adventure.",
+        "genre": "Pop",
+        "mood": "Happy",
+        "duration": "30 seconds",
+        "generation_mode": "Creative",
+        "creativity": 0.7,
+        "audio_type": "Instrumental",
+        "audio_file": "generated_music\\music_20260809_195535.wav",
+        "created_at": "2026-08-09 19:55:35",
+        "favorite": true
+    }
+]
