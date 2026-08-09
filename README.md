@@ -153,37 +153,37 @@ MUSICGENERATIONAI
 
 ### 🏠 Dashboard
 
-![Dashboard](https://github.com/Abhigna13/MusicGenerationAI/blob/main/screenshots/01_dashboard.png)
+![Dashboard](https://github.com/Abhigna13/MusicGenerationAI/blob/main/assets/screenshots/01_dashboard.png)
 
 ---
 
 ### 🎵 Music Generation
 
-![Music Generation](https://github.com/Abhigna13/MusicGenerationAI/blob/main/screenshots/02_music_generation.png)
+![Music Generation](https://github.com/Abhigna13/MusicGenerationAI/blob/main/assets/screenshots/02_music_generation.png)
 
 ---
 
 ### 🎧 Generated Music
 
-![Generated Music](https://github.com/Abhigna13/MusicGenerationAI/blob/main/screenshots/03_generated_music.png)
+![Generated Music](https://github.com/Abhigna13/MusicGenerationAI/blob/main/assets/screenshots/03_generated_music.png)
 
 ---
 
 ### 🎼 Music Library
 
-![Music Library](https://github.com/Abhigna13/MusicGenerationAI/blob/main/screenshots/04_music_library.png)
+![Music Library](https://github.com/Abhigna13/MusicGenerationAI/blob/main/assets/screenshots/04_music_library.png)
 
 ---
 
 ### 📋 Playlists
 
-![Playlists](https://github.com/Abhigna13/MusicGenerationAI/blob/main/screenshots/05_playlists.png)
+![Playlists](https://github.com/Abhigna13/MusicGenerationAI/blob/main/assets/screenshots/05_playlists.png)
 
 ---
 
 ### 📊 Listening Statistics
 
-![Listening Statistics](https://github.com/Abhigna13/MusicGenerationAI/blob/main/screenshots/06_listening_statistics.png)
+![Listening Statistics](https://github.com/Abhigna13/MusicGenerationAI/blob/main/assets/screenshots/06_listening_statistics.png)
 
 ---
 
