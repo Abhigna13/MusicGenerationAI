@@ -58,24 +58,21 @@ st.set_page_config(
     layout="wide"
 )
 
-/* Fix AI Engine / Streamlit alert text visibility */
+/* AI Engine info box - clear readable text */
 div[data-testid="stAlert"] {
-    background-color: #26364A !important;
+    background: #26364A !important;
     border: 1px solid #52677F !important;
-    border-radius: 12px !important;
+    border-radius: 16px !important;
 }
 
-div[data-testid="stAlert"] p,
-div[data-testid="stAlert"] span,
-div[data-testid="stAlert"] div,
-div[data-testid="stAlert"] [data-testid="stMarkdownContainer"] {
+div[data-testid="stAlert"] * {
     color: #FFFFFF !important;
     opacity: 1 !important;
 }
 
 div[data-testid="stAlert"] svg {
-    fill: #FFFFFF !important;
     color: #FFFFFF !important;
+    fill: #FFFFFF !important;
 }
 
 </style>
