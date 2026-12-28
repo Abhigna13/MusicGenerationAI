@@ -374,6 +374,28 @@ div[data-baseweb="menu"] li {
     color: #ffffff !important;
 }
 
+/* =========================================
+   AI ENGINE INFO ALERT - HIGH CONTRAST
+========================================= */
+
+.stApp [data-testid="stAlert"] {
+    background: #26364A !important;
+    background-color: #26364A !important;
+    border: 1px solid #52677F !important;
+    border-radius: 16px !important;
+}
+
+.stApp [data-testid="stAlert"] * {
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+    opacity: 1 !important;
+}
+
+.stApp [data-testid="stAlert"] svg {
+    color: #FFFFFF !important;
+    fill: #FFFFFF !important;
+}
+
     </style>
     """,
     unsafe_allow_html=True
