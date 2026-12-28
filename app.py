@@ -351,22 +351,6 @@ div[data-testid="stVerticalBlockBorderWrapper"] label {
         }
     }
 
-    /* Fix Streamlit alert text visibility */
-[data-testid="stAlert"] {
-    color: #4a2330 !important;
-}
-
-[data-testid="stAlert"] p,
-[data-testid="stAlert"] div,
-[data-testid="stAlert"] span {
-    color: #4a2330 !important;
-}
-
-/* Warning message */
-[data-testid="stAlert"][data-baseweb="notification"] {
-    color: #4a2330 !important;
-}
-
 /* AI Engine info box - clear readable text */
 div[data-testid="stAlert"] {
     background: #26364A !important;
@@ -374,20 +358,22 @@ div[data-testid="stAlert"] {
     border-radius: 16px !important;
 }
 
-div[data-testid="stAlert"] * {
+div[data-testid="stAlert"] p,
+div[data-testid="stAlert"] span,
+div[data-testid="stAlert"] [data-testid="stMarkdownContainer"] {
     color: #FFFFFF !important;
     opacity: 1 !important;
 }
 
 div[data-testid="stAlert"] svg {
     color: #FFFFFF !important;
-    fill: #FFFFFF !important;
 }
 
     </style>
     """,
     unsafe_allow_html=True
 )
+
 
 
 # ==================================================
