@@ -2,7 +2,6 @@ streamlit==1.49.1
 torch
 torchaudio
 transformers
-transformers
 numpy
 scipy
 soundfile
