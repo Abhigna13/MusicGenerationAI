@@ -369,6 +369,27 @@ div[data-testid="stAlert"] svg {
     color: #FFFFFF !important;
 }
 
+/* FIX: Consistent dark selectboxes */
+div[data-baseweb="select"] > div {
+    background-color: #302a2a !important;
+    border: 1px solid #e7c29e !important;
+}
+
+div[data-baseweb="select"] span,
+div[data-baseweb="select"] input {
+    color: #fff7ec !important;
+    -webkit-text-fill-color: #fff7ec !important;
+}
+
+div[data-baseweb="popover"],
+div[data-baseweb="menu"] {
+    background-color: #302a2a !important;
+}
+
+div[data-baseweb="menu"] li {
+    color: #fff7ec !important;
+}
+
     </style>
     """,
     unsafe_allow_html=True
