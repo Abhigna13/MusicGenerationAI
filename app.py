@@ -58,6 +58,40 @@ st.set_page_config(
     layout="wide"
 )
 
+
+st.markdown("""
+<style>
+/* Sidebar labels */
+[data-testid="stSidebar"] label {
+    color: #F2F0E9 !important;
+}
+
+/* Sidebar dropdown backgrounds */
+[data-testid="stSidebar"] [data-baseweb="select"] > div {
+    background-color: #3B2029 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #D8A0A8 !important;
+}
+
+/* Selected dropdown text */
+[data-testid="stSidebar"] [data-baseweb="select"] input {
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+}
+
+/* Dropdown arrow */
+[data-testid="stSidebar"] [data-baseweb="select"] svg {
+    fill: #FFFFFF !important;
+}
+
+/* Sidebar general text */
+[data-testid="stSidebar"] {
+    color: #F2F0E9 !important;
+}
+</style>
+""", unsafe_allow_html=True)
+
+
 st.markdown(
     """
     <style>
