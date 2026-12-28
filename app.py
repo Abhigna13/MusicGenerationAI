@@ -238,7 +238,6 @@ div[data-testid="stVerticalBlockBorderWrapper"] label {
 
     .stTextInput > div > div > input,
     .stTextArea textarea,
-    .stSelectbox > div > div > div,
     .stNumberInput input,
     .stDateInput input {
         background-color: #fffdf8 !important;
@@ -258,22 +257,6 @@ div[data-testid="stVerticalBlockBorderWrapper"] label {
         padding: 0.9rem 1rem;
     }
 
-    .stSelectbox [data-baseweb="select"] > div,
-    .stSelectbox [data-baseweb="select"] [role="button"] {
-        background-color: #fffdf8 !important;
-        color: var(--text) !important;
-        border: 1px solid rgba(201, 108, 62, 0.28) !important;
-        border-radius: 14px !important;
-    }
-
-    .stSelectbox [role="listbox"] {
-        background: #fffdf8 !important;
-        border: 1px solid rgba(201, 108, 62, 0.18) !important;
-    }
-
-    .stSelectbox [role="option"] {
-        color: var(--text) !important;
-    }
 
     div.stButton > button,
     .stDownloadButton > button {
@@ -351,43 +334,44 @@ div[data-testid="stVerticalBlockBorderWrapper"] label {
         }
     }
 
-/* AI Engine info box - clear readable text */
-div[data-testid="stAlert"] {
-    background: #26364A !important;
-    border: 1px solid #52677F !important;
-    border-radius: 16px !important;
-}
 
-div[data-testid="stAlert"] p,
-div[data-testid="stAlert"] span,
-div[data-testid="stAlert"] [data-testid="stMarkdownContainer"] {
-    color: #FFFFFF !important;
-    opacity: 1 !important;
-}
+/* =========================================
+   DARK SELECTBOX CONTROL
+========================================= */
 
-div[data-testid="stAlert"] svg {
-    color: #FFFFFF !important;
-}
-
-/* FIX: Consistent dark selectboxes */
-div[data-baseweb="select"] > div {
+.stApp [data-baseweb="select"] > div {
     background-color: #302a2a !important;
     border: 1px solid #e7c29e !important;
+    border-radius: 14px !important;
 }
 
-div[data-baseweb="select"] span,
-div[data-baseweb="select"] input {
+.stApp [data-baseweb="select"] span,
+.stApp [data-baseweb="select"] input {
     color: #fff7ec !important;
     -webkit-text-fill-color: #fff7ec !important;
 }
 
-div[data-baseweb="popover"],
-div[data-baseweb="menu"] {
+/* Dropdown popup */
+[data-baseweb="popover"],
+[data-baseweb="popover"] > div,
+[data-baseweb="menu"],
+[role="listbox"] {
     background-color: #302a2a !important;
+    color: #fff7ec !important;
 }
 
+/* Dropdown options */
+[role="option"],
 div[data-baseweb="menu"] li {
+    background-color: #302a2a !important;
     color: #fff7ec !important;
+}
+
+/* Hover and selected option */
+[role="option"]:hover,
+[role="option"][aria-selected="true"] {
+    background-color: #5a2130 !important;
+    color: #ffffff !important;
 }
 
     </style>
