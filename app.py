@@ -58,26 +58,6 @@ st.set_page_config(
     layout="wide"
 )
 
-/* AI Engine info box - clear readable text */
-div[data-testid="stAlert"] {
-    background: #26364A !important;
-    border: 1px solid #52677F !important;
-    border-radius: 16px !important;
-}
-
-div[data-testid="stAlert"] * {
-    color: #FFFFFF !important;
-    opacity: 1 !important;
-}
-
-div[data-testid="stAlert"] svg {
-    color: #FFFFFF !important;
-    fill: #FFFFFF !important;
-}
-
-</style>
-""", unsafe_allow_html=True)
-
 
 st.markdown(
     """
@@ -385,6 +365,23 @@ div[data-testid="stVerticalBlockBorderWrapper"] label {
 /* Warning message */
 [data-testid="stAlert"][data-baseweb="notification"] {
     color: #4a2330 !important;
+}
+
+/* AI Engine info box - clear readable text */
+div[data-testid="stAlert"] {
+    background: #26364A !important;
+    border: 1px solid #52677F !important;
+    border-radius: 16px !important;
+}
+
+div[data-testid="stAlert"] * {
+    color: #FFFFFF !important;
+    opacity: 1 !important;
+}
+
+div[data-testid="stAlert"] svg {
+    color: #FFFFFF !important;
+    fill: #FFFFFF !important;
 }
 
     </style>
